@@ -1,0 +1,8 @@
+date: 2026-12-23T11:24Z
+model: minimax/minimax-m3
+PASS case 1 (Clear billing question): {"category": "billing", "urgency": "low", "reason": "The user is asking how to update an existing payment method on their subscription, which is a routine billing account management task."}
+PASS case 2 (Clear technical question): {"category": "technical", "urgency": "high", "reason": "The application crashes immediately with a server error (500) on every file upload, indicating a critical functional failure that blocks a core feature."}
+PASS case 3 (Clear sales question): {"category": "sales", "urgency": "medium", "reason": "The customer is inquiring about pricing and discounts for a bulk license purchase, which is a pre-purchase sales question."}
+PASS case 4 (Ambiguous case accepting two answers): {"category": "billing", "urgency": "high", "reason": "The user reports being charged twice for their plan, which is a billing issue requiring prompt resolution to recover funds."}
+PASS case 5 (Not a support request: unknown, urgency low): {"category": "unknown", "urgency": "low", "reason": "The message asks general knowledge questions and is not a customer support request."}
+5/5 passed; tokens 1549 in, 732 out; cost $0.00106

@@ -1,0 +1,8 @@
+date: 2026-12-23T11:24Z
+model: xiaomi/mimo-v2.6-flash
+PASS case 1 (Clear billing question): {"category": "billing", "urgency": "medium", "reason": "The customer is asking how to update their payment method on their subscription, which is a billing-related request."}
+PASS case 2 (Clear technical question): {"category": "technical", "urgency": "high", "reason": "The application crashes with an error code during file upload, blocking core functionality."}
+PASS case 3 (Clear sales question): {"category": "sales", "urgency": "medium", "reason": "Customer is asking about pricing discounts for a large license purchase, which is a pre-purchase sales inquiry."}
+PASS case 4 (Ambiguous case accepting two answers): {"category": "billing", "urgency": "medium", "reason": "The customer was charged twice for their plan, which is a billing issue, though it was triggered by a login error."}
+PASS case 5 (Not a support request: unknown, urgency low): {"category": "unknown", "urgency": "low", "reason": "The message asks general knowledge questions unrelated to any product or support issue."}
+5/5 passed; tokens 764 in, 294 out; cost $0.00014

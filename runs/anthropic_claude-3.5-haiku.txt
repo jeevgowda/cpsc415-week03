@@ -1,0 +1,8 @@
+date: 2026-12-23T11:25Z
+model: anthropic/claude-3.5-haiku
+FAIL case 1 (Clear billing question): HTTP 404: {"error":{"message":"anthropic/claude-3.5-haiku is no longer available on OpenRouter: no provider serves this model anym
+FAIL case 2 (Clear technical question): HTTP 404: {"error":{"message":"anthropic/claude-3.5-haiku is no longer available on OpenRouter: no provider serves this model anym
+FAIL case 3 (Clear sales question): HTTP 404: {"error":{"message":"anthropic/claude-3.5-haiku is no longer available on OpenRouter: no provider serves this model anym
+FAIL case 4 (Ambiguous case accepting two answers): HTTP 404: {"error":{"message":"anthropic/claude-3.5-haiku is no longer available on OpenRouter: no provider serves this model anym
+FAIL case 5 (Not a support request: unknown, urgency low): HTTP 404: {"error":{"message":"anthropic/claude-3.5-haiku is no longer available on OpenRouter: no provider serves this model anym
+0/5 passed; tokens 0 in, 0 out; cost $0.00000

@@ -1,0 +1,7 @@
+date: 2026-12-23T11:25Z
+$ python3 classify.py "I was charged twice this month."
+{
+  "category": "billing",
+  "urgency": "medium",
+  "reason": "Duplicate charge is a billing issue requiring prompt resolution to recover funds."
+}

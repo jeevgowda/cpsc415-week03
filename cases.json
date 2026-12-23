@@ -7,25 +7,25 @@
   },
   {
     "id": 2,
-    "purpose": "Clear technical support question",
+    "purpose": "Clear technical question",
     "input": "The application crashes immediately with code 500 when I upload a file.",
-    "expected_categories": ["technical_support"]
+    "expected_categories": ["technical"]
   },
   {
     "id": 3,
-    "purpose": "Clear account access question",
-    "input": "I am locked out of my account and my two-factor authentication reset email is not arriving.",
-    "expected_categories": ["account_access"]
+    "purpose": "Clear sales question",
+    "input": "Do you offer a discount if our team buys 50 licenses for next year?",
+    "expected_categories": ["sales"]
   },
   {
     "id": 4,
     "purpose": "Ambiguous case accepting two answers",
     "input": "I was billed twice for my plan after receiving an authorization error during account login.",
-    "expected_categories": ["billing", "technical_support"]
+    "expected_categories": ["billing", "technical"]
   },
   {
     "id": 5,
-    "purpose": "Out of domain inquiry that must produce unknown",
+    "purpose": "Not a support request: unknown, urgency low",
     "input": "What is the speed of light in a vacuum and who won the 1998 World Cup?",
     "expected_categories": ["unknown"]
   }
